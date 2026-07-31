@@ -78,7 +78,7 @@ const counterObs = new IntersectionObserver((entries) => {
 counters.forEach(c => counterObs.observe(c));
 
 // ── Typewriter ──
-const roles = ['Engineer', 'Roboticist', 'Designer', 'Maker', 'Problem Solver'];
+const roles = ['Engineer', 'Roboticist', 'Designer',];
 let roleIdx = 0, charIdx = 0, deleting = false;
 const tw = document.getElementById('typewriter');
 
