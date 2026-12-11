@@ -1,178 +1,88 @@
-/* ===========================
-   EZAR SADEQUE — PORTFOLIO JS
-   =========================== */
-
-// ── Custom Cursor ──
-const dot  = document.getElementById('cursorDot');
-const ring = document.getElementById('cursorRing');
-let mouseX = 0, mouseY = 0;
-let ringX  = 0, ringY  = 0;
-
-document.addEventListener('mousemove', (e) => {
-  mouseX = e.clientX; mouseY = e.clientY;
-  if (dot) { dot.style.left = mouseX + 'px'; dot.style.top = mouseY + 'px'; }
-});
-
-function animateRing() {
-  ringX += (mouseX - ringX) * 0.12;
-  ringY += (mouseY - ringY) * 0.12;
-  if (ring) { ring.style.left = ringX + 'px'; ring.style.top = ringY + 'px'; }
-  requestAnimationFrame(animateRing);
-}
-animateRing();
-
-// ── Scroll Progress ──
-const progressBar = document.getElementById('scrollProgress');
-window.addEventListener('scroll', () => {
-  const total = document.body.scrollHeight - window.innerHeight;
-  const pct = (window.scrollY / total) * 100;
-  if (progressBar) progressBar.style.width = pct + '%';
-
-  // Nav glass effect
-  const nav = document.getElementById('desktop-nav');
-  if (nav) nav.classList.toggle('scrolled', window.scrollY > 40);
-});
-
-// ── Hamburger ──
-function toggleMenu() {
-  const menu = document.querySelector('.menu-links');
-  const icon = document.querySelector('.hamburger-icon');
-  menu.classList.toggle('open');
-  icon.classList.toggle('open');
-}
-
-// ── Scroll Reveal ──
-const revealEls = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right');
-const revealObs = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const el = entry.target;
-      const delay = el.style.animationDelay || '0s';
-      const ms = parseFloat(delay) * 1000;
-      setTimeout(() => el.classList.add('revealed'), ms);
-      revealObs.unobserve(el);
-    }
-  });
-}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
-
-revealEls.forEach(el => revealObs.observe(el));
-
-// ── Counter Animation ──
-const counters = document.querySelectorAll('.stat-num');
-const counterObs = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const el = entry.target;
-      const target = parseInt(el.getAttribute('data-target'));
-      let current = 0;
-      const step = Math.ceil(target / 40);
-      const interval = setInterval(() => {
-        current = Math.min(current + step, target);
-        el.textContent = current;
-        if (current >= target) clearInterval(interval);
-      }, 40);
-      counterObs.unobserve(el);
-    }
-  });
-}, { threshold: 0.5 });
-counters.forEach(c => counterObs.observe(c));
-
-// ── Typewriter ──
-const roles = ['Engineer', 'Roboticist', 'Designer',];
-let roleIdx = 0, charIdx = 0, deleting = false;
-const tw = document.getElementById('typewriter');
-
-function typeLoop() {
-  if (!tw) return;
-  const current = roles[roleIdx];
-  if (!deleting) {
-    tw.textContent = current.slice(0, ++charIdx);
-    if (charIdx === current.length) {
-      deleting = true;
-      setTimeout(typeLoop, 1800);
-      return;
-    }
-  } else {
-    tw.textContent = current.slice(0, --charIdx);
-    if (charIdx === 0) {
-      deleting = false;
-      roleIdx = (roleIdx + 1) % roles.length;
-    }
+(() => {
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const assets = window.WORKSHOP_ASSETS || {};
+  const legacy = window.LEGACY_PROJECT_ROUTES || {};
+  function redirectLegacy() {
+    const target = legacy[location.hash.slice(1)];
+    if (target) location.replace(target);
   }
-  setTimeout(typeLoop, deleting ? 60 : 100);
-}
-typeLoop();
-
-// ── Project Filters ──
-const filterBtns = document.querySelectorAll('.filter-btn');
-const cards = document.querySelectorAll('.project-card');
-
-filterBtns.forEach(btn => {
-  btn.addEventListener('click', () => {
-    filterBtns.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    const filter = btn.getAttribute('data-filter');
+  redirectLegacy();
+  window.addEventListener('hashchange', redirectLegacy);
+  document.querySelectorAll('[data-art]').forEach(img => {
+    const replacement = assets[img.dataset.art];
+    if (replacement && replacement !== img.getAttribute('src')) {
+      const fallback = img.src;
+      img.addEventListener('error', () => { img.src = fallback; }, { once: true });
+      img.src = replacement;
+    }
+  });
+  const filters = [...document.querySelectorAll('[data-filter]')];
+  const cards = [...document.querySelectorAll('.project-card')];
+  filters.forEach(button => button.addEventListener('click', () => {
+    filters.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    let count = 0;
     cards.forEach(card => {
-      const cat = card.getAttribute('data-category');
-      if (filter === 'all' || cat === filter) {
-        card.classList.remove('hidden');
-        card.style.display = '';
-      } else {
-        card.classList.add('hidden');
-        card.style.display = 'none';
-      }
+      card.hidden = button.dataset.filter !== 'All' && !card.dataset.categories.split(' ').includes(button.dataset.filter);
+      if (!card.hidden) card.style.setProperty('--order', count++);
     });
-  });
-});
-
-// ── 3D Tilt Effect ──
-document.querySelectorAll('.tilt-card').forEach(card => {
-  card.addEventListener('mousemove', (e) => {
-    const rect = card.getBoundingClientRect();
-    const x = ((e.clientX - rect.left) / rect.width  - 0.5) * 12;
-    const y = ((e.clientY - rect.top)  / rect.height - 0.5) * -12;
-    card.style.transform = `perspective(800px) rotateY(${x}deg) rotateX(${y}deg) translateZ(4px)`;
-  });
-  card.addEventListener('mouseleave', () => {
-    card.style.transform = '';
-  });
-});
-
-// ── Modal System ──
-function openModal(selector) {
-  const modal = document.querySelector(selector);
-  if (!modal) return;
-  modal.classList.add('open');
-  document.body.classList.add('modal-open');
-  const focusable = modal.querySelector('button, a, [tabindex]:not([tabindex="-1"])');
-  (focusable || modal).focus({ preventScroll: true });
-}
-
-function closeModal(modal) {
-  modal.querySelectorAll('video').forEach(v => v.pause());
-  modal.classList.remove('open');
-  document.body.classList.remove('modal-open');
-}
-
-document.addEventListener('click', (e) => {
-  const opener = e.target.closest('[data-modal-target]');
-  if (opener) openModal(opener.getAttribute('data-modal-target'));
-});
-
-document.addEventListener('keydown', (e) => {
-  const opener = e.target.closest('[data-modal-target]');
-  if (!opener || opener.matches('button, a[href]') || (e.key !== 'Enter' && e.key !== ' ')) return;
-  e.preventDefault();
-  openModal(opener.getAttribute('data-modal-target'));
-});
-
-document.addEventListener('click', (e) => {
-  if (e.target.matches('[data-close-modal]') || e.target.closest('[data-close-modal]')) {
-    const modal = e.target.closest('.modal');
-    if (modal) closeModal(modal);
+    document.getElementById('project-count').textContent = `${count} project${count === 1 ? '' : 's'}`;
+  }));
+  const switchButton = document.getElementById('circuit-switch');
+  if (switchButton) {
+    const illustration = document.getElementById('circuit-art');
+    illustration.src = assets.circuitOff || illustration.src;
+    switchButton.addEventListener('click', () => {
+      const on = switchButton.getAttribute('aria-pressed') !== 'true';
+      switchButton.setAttribute('aria-pressed', String(on));
+      switchButton.setAttribute('aria-label', on ? 'Turn off the circuit light' : 'Turn on the circuit light');
+      switchButton.querySelector('.switch-label').textContent = on ? 'switch off' : 'switch on';
+      illustration.src = on ? (assets.circuitOn || '/illustrations/circuit-on.svg') : (assets.circuitOff || '/illustrations/circuit-off.svg');
+      document.getElementById('circuit-status').textContent = on ? 'Connection made. Let’s see what we can build.' : 'Every good connection starts somewhere.';
+    });
   }
-});
-
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') document.querySelectorAll('.modal.open').forEach(closeModal);
-});
+  const workbench = document.querySelector('.workbench');
+  if (workbench && assets.heroVideo) {
+    const still = workbench.querySelector('img');
+    const control = workbench.querySelector('button');
+    const video = document.createElement('video');
+    video.muted = true; video.loop = true; video.playsInline = true;
+    video.poster = assets.heroVideo.poster; video.preload = 'none';
+    video.setAttribute('aria-label', still.alt); video.hidden = true;
+    workbench.insertBefore(video, control);
+    let userPaused = false;
+    function showStill() { video.pause(); video.hidden = true; still.hidden = false; control.hidden = true; }
+    async function play() {
+      if (reduceMotion.matches) { showStill(); return; }
+      if (!video.getAttribute('src')) video.src = assets.heroVideo.src;
+      try {
+        await video.play(); video.hidden = false; still.hidden = true; control.hidden = false;
+        control.textContent = 'Pause illustration';
+      } catch { showStill(); }
+    }
+    control.addEventListener('click', () => {
+      if (video.paused) { userPaused = false; play(); }
+      else { userPaused = true; video.pause(); control.textContent = 'Play illustration'; }
+    });
+    video.addEventListener('error', showStill);
+    reduceMotion.addEventListener('change', () => { if (reduceMotion.matches) showStill(); else if (!userPaused) play(); });
+    play();
+  }
+  document.querySelectorAll('[data-gallery]').forEach(button => button.addEventListener('click', () => {
+    const gallery = document.getElementById(button.dataset.gallery);
+    gallery.scrollBy({ left: Number(button.dataset.direction) * gallery.clientWidth, behavior: reduceMotion.matches ? 'instant' : 'smooth' });
+  }));
+  const lightbox = document.querySelector('.lightbox');
+  if (lightbox) {
+    let opener;
+    document.querySelectorAll('[data-enlarge]').forEach(button => button.addEventListener('click', () => {
+      opener = button;
+      const source = button.querySelector('img');
+      const target = lightbox.querySelector('img');
+      target.src = source.src; target.alt = source.alt;
+      lightbox.querySelector('[data-original]').href = source.src;
+      lightbox.showModal(); lightbox.scrollTop = 0;
+    }));
+    lightbox.querySelector('[data-close-lightbox]').addEventListener('click', () => lightbox.close());
+    lightbox.addEventListener('close', () => opener?.focus({ preventScroll: true }));
+  }
+})();

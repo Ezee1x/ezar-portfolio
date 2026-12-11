@@ -1,0 +1,378 @@
+[
+  {
+    "title": "Modular Solar Charging & Reading Light",
+    "slug": "solar-reading-light",
+    "category": "Hardware",
+    "categories": [
+      "Hardware",
+      "Product"
+    ],
+    "discipline": "Solar · Product design",
+    "year": "",
+    "shortDescription": "Solar-powered lamp + USB charger designed for off-grid study. Deployed in rural Bangladesh.",
+    "tagline": "A little light. A longer evening.",
+    "thumbnail": "/static/optimized/SLight-base-thumb.webp",
+    "heroMedia": "/static/optimized/SLight-base.webp",
+    "images": [
+      {
+        "src": "/static/ogSL.png",
+        "alt": "Early prototype of the solar study light"
+      },
+      {
+        "src": "/static/SLon.png",
+        "alt": "Final solar study light"
+      },
+      {
+        "src": "/static/parts.png",
+        "alt": "All parts laid out"
+      },
+      {
+        "src": "/static/insideSL.png",
+        "alt": "Inside the base"
+      },
+      {
+        "src": "/static/frontviewSL.jpeg",
+        "alt": "Front view of the lamp"
+      },
+      {
+        "src": "/static/sideviewSL.png",
+        "alt": "Side view"
+      },
+      {
+        "src": "/static/SLon.png",
+        "alt": "Lamp on"
+      },
+      {
+        "src": "/static/impact1.JPG",
+        "alt": "Two siblings studying at night under solar lamp"
+      },
+      {
+        "src": "/static/impact2.JPG",
+        "alt": "Child reading in bed with lamp"
+      }
+    ],
+    "videos": [],
+    "role": "Design and development",
+    "technicalSpecifications": [],
+    "externalLinks": [],
+    "sections": [
+      {
+        "source": "content/case-studies/solar-reading-light.html"
+      }
+    ],
+    "featured": true,
+    "legacyHash": "modal-project-1",
+    "status": "published",
+    "originalVideos": []
+  },
+  {
+    "title": "QoreSites",
+    "slug": "qoresites",
+    "category": "Software",
+    "categories": [
+      "Software",
+      "Product"
+    ],
+    "discipline": "Product engineering · Energy technology",
+    "year": "2026",
+    "shortDescription": "A geospatial site intelligence prototype for preliminary battery energy storage assessments.",
+    "tagline": "Site intelligence, without the site visit.",
+    "thumbnail": "/static/qoresites/01-address-search-gis.webp",
+    "heroMedia": "/static/qoresites/01-address-search-gis.webp",
+    "images": [
+      {
+        "src": "/static/qoresites/01-address-search-gis.webp",
+        "alt": "Hero image. Massachusetts address lookup, satellite imagery, parcel boundaries, mapped roofprints, roads, FEMA flood hazards and MassDEP wetlands. Selected parcel not returned in this capture; keep uncertainty visible."
+      },
+      {
+        "src": "/static/qoresites/02-ai-annotations-street-view.webp",
+        "alt": "Primary feature image. Aerial image annotations for trees, buildings, fenced area and a possible BESS location; synchronized Street View camera. Grounding DINO Tiny ONNX; 9-second analysis displayed for this image only; machine detected, not engineer verified."
+      },
+      {
+        "src": "/static/qoresites/04-elevation-detail.webp",
+        "alt": "Preferred elevation image. Median ~465 ft; sampled min 459.3 ft, max 467.7 ft, range 8.4 ft. The example parcel is a manually selected candidate requiring verification."
+      },
+      {
+        "src": "/static/qoresites/03-elevation-full-interface.webp",
+        "alt": "Full explorer context, LiDAR-derived elevation and parcel/building outlines. Includes browser chrome and localhost; use as secondary evidence."
+      },
+      {
+        "src": "/static/qoresites/05-environmental-site-record.webp",
+        "alt": "Structured engineering fields, evidence/review, source and method, flood/wetlands/elevation, missing wind and snow criteria; preliminary screening, not a compliance finding."
+      },
+      {
+        "src": "/static/qoresites/06-electricity-data-import.webp",
+        "alt": "CSV sample analysis, 105,829.02 kWh and 295 kW maximum observed for May 2026 synthetic readings; not actual facility consumption. Utility bills and rate schedule not retrieved."
+      },
+      {
+        "src": "/static/qoresites/07-verification-queue.webp",
+        "alt": "Five critical missing items: single-line diagram availability, main breaker/bus ratings, utility transformer ratings, service amperage, available electrical capacity. Field-specific file attachments and customer information request."
+      },
+      {
+        "src": "/static/qoresites/08-document-management.webp",
+        "alt": "Saved maps, additional files and site photos; three saved map files shown. Evidence management, not engineering approval."
+      },
+      {
+        "src": "/static/qoresites/09-overview-site-completeness.webp",
+        "alt": "Example dashboard: one site, 13/52 fields collected (25%), 39 missing required fields, 51 outstanding items including five critical, zero ready for review. Counts describe this saved demo state only; outstanding includes review work and is not equivalent to missing fields."
+      }
+    ],
+    "videos": [
+      "/static/optimized/qoresites-demo.mp4"
+    ],
+    "role": "Three-person team",
+    "technicalSpecifications": [],
+    "externalLinks": [],
+    "sections": [
+      {
+        "source": "content/case-studies/qoresites.html"
+      }
+    ],
+    "featured": true,
+    "legacyHash": "qoresites",
+    "status": "published",
+    "originalVideos": [
+      "/static/qoresites/demo.mp4"
+    ]
+  },
+  {
+    "title": "Transformer Radiator Drawing",
+    "slug": "transformer-radiator",
+    "category": "Design",
+    "categories": [
+      "Design"
+    ],
+    "discipline": "Engineering · Technical drawing",
+    "year": "",
+    "shortDescription": "Fabrication-ready transformer radiator drawing produced during internship at Reverie Engineering.",
+    "tagline": "From specification to shop floor.",
+    "thumbnail": "/static/optimized/rad1-thumb.webp",
+    "heroMedia": "/static/optimized/rad1.webp",
+    "images": [
+      {
+        "src": "/static/rad1.png",
+        "alt": "Radiator assembly drawing"
+      }
+    ],
+    "videos": [],
+    "role": "Engineering intern",
+    "technicalSpecifications": [],
+    "externalLinks": [],
+    "sections": [
+      {
+        "source": "content/case-studies/transformer-radiator.html"
+      }
+    ],
+    "featured": true,
+    "legacyHash": "modal-project-4",
+    "status": "published",
+    "originalVideos": []
+  },
+  {
+    "title": "Solar Lamp Project Continued",
+    "slug": "solar-lamp-continued",
+    "category": "Hardware",
+    "categories": [
+      "Hardware",
+      "Product"
+    ],
+    "discipline": "Solar · Prototype iteration",
+    "year": "",
+    "shortDescription": "Next-generation iterations of the solar lamp, documented with a video walkthrough.",
+    "tagline": "One prototype leads to another.",
+    "thumbnail": "/static/optimized/SLights-linedup-thumb.webp",
+    "heroMedia": "/static/optimized/SLights-linedup.webp",
+    "images": [],
+    "videos": [
+      "/static/optimized/SLight-video.mp4"
+    ],
+    "role": "",
+    "technicalSpecifications": [],
+    "externalLinks": [],
+    "sections": [
+      {
+        "source": "content/case-studies/solar-lamp-continued.html"
+      }
+    ],
+    "featured": true,
+    "legacyHash": "modal-project-5",
+    "status": "published",
+    "originalVideos": [
+      "/static/SLight-video.mp4"
+    ]
+  },
+  {
+    "title": "FTC 2026 Competition Robot",
+    "slug": "ftc-2026",
+    "category": "Robotics",
+    "categories": [
+      "Robotics"
+    ],
+    "discipline": "Mechanical design · FTC",
+    "year": "2026",
+    "shortDescription": "Latest FTC season robot — dual actuator system, optimized for high basket and ascent scoring.",
+    "tagline": "Built for the next challenge.",
+    "thumbnail": "/static/optimized/FTC2026ROBOT-thumb.webp",
+    "heroMedia": "/static/optimized/FTC2026ROBOT.webp",
+    "images": [],
+    "videos": [
+      "/static/optimized/FTC2026ROBOTVIDEO.mp4"
+    ],
+    "role": "",
+    "technicalSpecifications": [],
+    "externalLinks": [],
+    "sections": [
+      {
+        "source": "content/case-studies/ftc-2026.html"
+      }
+    ],
+    "featured": true,
+    "legacyHash": "modal-project-6",
+    "status": "published",
+    "originalVideos": [
+      "/static/FTC2026ROBOTVIDEO.mp4"
+    ]
+  },
+  {
+    "title": "FTC 2025 Competition Robot",
+    "slug": "ftc-2025",
+    "category": "Robotics",
+    "categories": [
+      "Robotics"
+    ],
+    "discipline": "Mechanical design · FTC",
+    "year": "2025",
+    "shortDescription": "Mecanum-drive robot with roller intake, bucket outtake, and dual linear slides. Lead designer.",
+    "tagline": "Small iterations. Better mechanisms.",
+    "thumbnail": "/static/optimized/FTC2024-thumb.webp",
+    "heroMedia": "/static/optimized/FTC2024.webp",
+    "images": [
+      {
+        "src": "/static/FTC2024.jpg",
+        "alt": "Team 14156 with FTC robot"
+      },
+      {
+        "src": "/static/chasis.jpg",
+        "alt": "Square goBILDA chassis with mecanum wheels"
+      },
+      {
+        "src": "/static/linearslides.png",
+        "alt": "Dual linear slides with cross-hopper"
+      },
+      {
+        "src": "/static/initalspool.png",
+        "alt": "Initial spool design"
+      },
+      {
+        "src": "/static/finalspool.png",
+        "alt": "Final spool design"
+      },
+      {
+        "src": "/static/initalhook.png",
+        "alt": "Initial hook design"
+      },
+      {
+        "src": "/static/finalhook.png",
+        "alt": "Final hook design"
+      },
+      {
+        "src": "/static/design1.png",
+        "alt": "View 1"
+      },
+      {
+        "src": "/static/design2.png",
+        "alt": "View 2"
+      },
+      {
+        "src": "/static/design3.png",
+        "alt": "View 3"
+      },
+      {
+        "src": "/static/design4.png",
+        "alt": "View 4"
+      }
+    ],
+    "videos": [],
+    "role": "Lead designer · Team 14156",
+    "technicalSpecifications": [],
+    "externalLinks": [],
+    "sections": [
+      {
+        "source": "content/case-studies/ftc-2025.html"
+      }
+    ],
+    "featured": true,
+    "legacyHash": "modal-project-2",
+    "status": "published",
+    "originalVideos": []
+  },
+  {
+    "title": "FTC 2024 Competition Robot",
+    "slug": "ftc-2024",
+    "category": "Robotics",
+    "categories": [
+      "Robotics"
+    ],
+    "discipline": "Mechanical design · FTC",
+    "year": "2024",
+    "shortDescription": "Full-season portfolio — intake, outtake, linear slides, drone launcher. Advanced to Super-Qualifiers.",
+    "tagline": "Learning to build as a team.",
+    "thumbnail": "/static/optimized/GROUPPHOTO-thumb.webp",
+    "heroMedia": "/static/optimized/GROUPPHOTO.webp",
+    "images": [
+      {
+        "src": "/static/FTC2023FINAL2.png",
+        "alt": "FTC Team 14156 robot with rectangular mecanum chassis"
+      },
+      {
+        "src": "/static/BLADEDRAWING.jpg",
+        "alt": "Roller intake with early flap design"
+      },
+      {
+        "src": "/static/BLADE.png",
+        "alt": "Updated flap design"
+      },
+      {
+        "src": "/static/BUCKET.png",
+        "alt": "Bucket outtake"
+      },
+      {
+        "src": "/static/MISUMISLIDE.png",
+        "alt": "Misumi linear rails"
+      },
+      {
+        "src": "/static/misumi2.png",
+        "alt": "Kevlar string routing"
+      },
+      {
+        "src": "/static/SIDEPANEL.png",
+        "alt": "Side panel"
+      },
+      {
+        "src": "/static/DRONEDRAWINGS.png",
+        "alt": "Drone launcher drawings"
+      },
+      {
+        "src": "/static/DRONELAUNCHER.png",
+        "alt": "Drone launcher built"
+      },
+      {
+        "src": "/static/FTC2023FINAL2.png",
+        "alt": "final robot image"
+      }
+    ],
+    "videos": [],
+    "role": "Team 14156",
+    "technicalSpecifications": [],
+    "externalLinks": [],
+    "sections": [
+      {
+        "source": "content/case-studies/ftc-2024.html"
+      }
+    ],
+    "featured": true,
+    "legacyHash": "modal-project-3",
+    "status": "published",
+    "originalVideos": []
+  }
+]

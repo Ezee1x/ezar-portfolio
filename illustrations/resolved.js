@@ -1,0 +1,1 @@
+window.WORKSHOP_ASSETS = {"hero":"/illustrations/workshop-hero.svg","logo":"/illustrations/logo.svg","scroll":"/illustrations/scroll-arrow.svg","caliper":"/illustrations/caliper.svg","board":"/illustrations/circuit-board.svg","circuitOff":"/illustrations/circuit-off.svg","circuitOn":"/illustrations/circuit-on.svg","heroVideo":null};
