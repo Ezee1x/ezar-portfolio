@@ -1,0 +1,25 @@
+
+<figure class="media-card is-hero">
+<img alt="Radiator assembly drawing" decoding="async" height="1131" loading="lazy" src="/static/optimized/rad1.webp" width="1600"/>
+<figcaption class="centered-title">Radiator bank drawing — finned heat exchanger for ONAN cooling</figcaption>
+</figure>
+<h2 class="centered-title">Why this project</h2>
+<p>At Reverie Power &amp; Automation Engineering Ltd., I produced a fabrication-ready radiator drawing for a power transformer. The goal: convert specs into a clean, buildable layout with correct fin count, flange geometry, and service features—so a shop can manufacture, assemble, and maintain the radiator bank with zero ambiguity.</p>
+<h3 class="centered-title">Quick heat check</h3>
+<div class="calc-card">
+<pre><code>Heat per fin           = 275 W
+Fins per radiator      = 20
+Number of radiators    = 8
+Total fins             = 20 × 8 = 160
+Total dissipation      = 160 × 275 = 44,000 W</code></pre>
+<p class="legend-note">Back-of-envelope capacity check to sanity-check fin count vs. cooling requirement.</p>
+</div>
+<h2 class="centered-title">What I learned</h2>
+<ul class="bulleted">
+<li><strong>Spec → shop floor:</strong> turn client notes into unambiguous dims, weld notes, and a BOM that fabricators trust.</li>
+<li><strong>Cooling logic:</strong> how fin area, oil path, and air side ΔT set the radiator's effective heat transfer.</li>
+<li><strong>Tolerancing &amp; assembly:</strong> flange PCD/slots for alignment; lifting points placed for safe rigging.</li>
+<li><strong>Serviceability:</strong> valve/oil-cock &amp; clearance placement so a single radiator can be isolated and swapped.</li>
+</ul>
+<h2 class="centered-title">Transformer cooling — ONAN in one minute</h2>
+<p>Losses heat the oil. In <strong>ONAN</strong> (Oil-Natural/Air-Natural), hot oil rises through headers into finned radiators, sheds heat to ambient air by natural convection, then returns cooled. No pumps or fans — gravity and temperature differentials do all the work. The radiator fin count and geometry directly set how much heat the transformer can safely dissipate.</p>

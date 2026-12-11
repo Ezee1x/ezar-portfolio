@@ -1,0 +1,1 @@
+window.LEGACY_PROJECT_ROUTES = {"modal-project-1":"/projects/solar-reading-light/","qoresites":"/projects/qoresites/","modal-project-4":"/projects/transformer-radiator/","modal-project-5":"/projects/solar-lamp-continued/","modal-project-6":"/projects/ftc-2026/","modal-project-2":"/projects/ftc-2025/","modal-project-3":"/projects/ftc-2024/"};

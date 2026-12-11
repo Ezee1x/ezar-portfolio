@@ -1,0 +1,10 @@
+{
+  "hero": {"preferred": "/illustrations/workshop-hero.webp", "fallback": "/illustrations/workshop-hero.svg"},
+  "logo": {"preferred": "/illustrations/logo.webp", "fallback": "/illustrations/logo.svg"},
+  "scroll": {"preferred": "/illustrations/scroll-arrow.webp", "fallback": "/illustrations/scroll-arrow.svg"},
+  "caliper": {"preferred": "/illustrations/caliper.webp", "fallback": "/illustrations/caliper.svg"},
+  "board": {"preferred": "/illustrations/circuit-board.webp", "fallback": "/illustrations/circuit-board.svg"},
+  "circuitOff": {"preferred": "/illustrations/circuit-off.webp", "fallback": "/illustrations/circuit-off.svg"},
+  "circuitOn": {"preferred": "/illustrations/circuit-on.webp", "fallback": "/illustrations/circuit-on.svg"},
+  "heroVideo": {"enabled": false, "src": "/illustrations/workshop-hero.mp4", "poster": "/illustrations/workshop-poster.webp"}
+}

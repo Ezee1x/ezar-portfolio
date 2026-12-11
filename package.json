@@ -1,0 +1,11 @@
+{
+  "name": "ezar-workshop-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "lint": "node --check script.js && node --check scripts/build.mjs && node --check scripts/serve.mjs && node --check scripts/check.mjs && node --check scripts/sections.mjs",
+    "test": "node scripts/check.mjs"
+  }
+}

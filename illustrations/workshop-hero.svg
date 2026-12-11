@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 510" fill="none">
+<title>Ezar’s workshop: a solar lamp, laptop, robot and tools on an engineering workbench</title>
+<defs><pattern id="grid" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M13 0H0V13" stroke="#4D6D91" stroke-opacity=".14" stroke-width=".7"/></pattern><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V6" stroke="#4D6D91" stroke-opacity=".17"/></pattern></defs>
+<!-- Loose sheets pinned above the desk -->
+<g stroke="#4D6D91" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-7 388 124)"><path d="M326 55L453 59 450 183 324 180Z" fill="#F8F6F0"/><path d="M337 70H440V170H337Z" fill="url(#grid)" stroke="none"/><path d="M354 123L385 106 422 122 390 142Z M354 123V147L390 166 422 145V122 M390 142V166 M385 106V130 M354 147L385 130 422 145"/><path d="M339 86H379M339 91H364" stroke-width="1"/><path d="M376 54L401 55" stroke="#B6A285" stroke-width="12" stroke-opacity=".5"/></g>
+<g transform="rotate(5 532 115)"><path d="M476 55H586V164H476Z" fill="#F8F6F0"/><path d="M485 66H577V154H485Z" fill="url(#grid)" stroke="none"/><path d="M492 110H508V92H552V136H508V120H492M520 92V81M534 92V81M520 136V146M534 136V146"/><circle cx="529" cy="113" r="12"/><path d="M515 55H545" stroke="#B6A285" stroke-width="11" stroke-opacity=".5"/></g>
+<path d="M640 102Q665 96 671 78M665 81L672 76 674 85" stroke="#B16C42"/>
+<!-- worktop and trestles -->
+<path d="M204 326L839 319 948 358 138 369Z" fill="#E8E1D5"/><path d="M138 369L948 358 947 370 138 381Z" fill="#F8F6F0"/><path d="M148 375L938 364M186 346L838 335" stroke-width=".8"/><path d="M212 381L200 471 213 472 238 380M322 379L345 469 358 469 343 378M209 441L344 439M211 447L346 445"/><path d="M751 374L736 462 749 462 775 373M862 372L892 461 903 461 883 372M747 433L886 433M746 439L888 439"/><path d="M211 382L202 469M325 382L347 465M752 377L739 459" stroke-width=".7"/>
+<!-- Solar desk lamp -->
+<path d="M225 314L286 310 312 325 247 331 225 321Z" fill="#F8F6F0"/><path d="M247 331V340L312 333V325M225 321V329L247 340"/><circle cx="285" cy="320" r="3"/><path d="M257 313L265 260 216 214 245 156M267 313L274 258 226 212 253 160" stroke-width="3"/><path d="M261 297L269 266M239 237L225 222M229 199L244 171" stroke="#B16C42"/><circle cx="270" cy="260" r="6" fill="#F8F6F0"/><circle cx="221" cy="213" r="6" fill="#F8F6F0"/><path d="M237 155L258 145 292 177 245 195Z" fill="#E8E1D5"/><path d="M245 195Q269 202 292 177"/><path d="M248 189L284 176" stroke-width="1"/><path d="M256 201L276 250M281 193L319 235" stroke="#B16C42" stroke-dasharray="4 6" stroke-opacity=".5"/>
+<!-- Solar panel -->
+<path d="M167 264L209 257 221 312 174 321Z" fill="#E8E1D5"/><path d="M172 268L205 263 215 307 178 314Z" fill="url(#hatch)"/><path d="M184 267L193 311M196 265L204 309M175 282L209 276M177 297L212 291M174 321L167 329 221 319 221 312"/>
+<!-- laptop -->
+<path d="M416 215L562 220 552 313 406 307Z" fill="#F8F6F0"/><path d="M425 224L552 228 544 302 415 298Z" fill="#E8E1D5"/><path d="M425 224L552 228 544 302 415 298Z" fill="url(#grid)"/><path d="M406 307L552 313 584 340 431 339 392 324Z" fill="#F8F6F0"/><path d="M392 324V329L432 344 584 345V340M421 314L546 319 562 331 437 330Z"/><path d="M443 318L455 330M461 318L473 330M482 319L494 331M503 320L515 331M526 321L537 331M429 322L551 327" stroke-width=".7"/><path d="M465 335H503"/>
+<path d="M461 250L488 238 519 253 491 269Z M461 250V277L491 291 519 274V253 M491 269V291 M488 238V264L461 277 M488 264L519 274" stroke-width="1.3"/><circle cx="484" cy="219" r="1"/>
+<!-- open notebook and pencil -->
+<path d="M309 325L351 317 388 326 348 341Z" fill="#F8F6F0"/><path d="M351 317L357 331M318 327L342 323M325 331L346 327M362 326L374 327M313 332L347 345 387 330" stroke-width=".8"/><path d="M351 347L395 335M350 347L345 350 352 350 396 338Z" stroke="#B16C42"/>
+<!-- circuit board -->
+<path d="M602 321L649 313 677 329 629 339Z" fill="#DFE5D7"/><path d="M625 322L641 319 652 326 635 330Z M608 323L617 327 626 325M646 316L660 324 656 328M635 334L648 332 654 335" stroke="#687F68"/><circle cx="610" cy="320" r="1.5"/><circle cx="666" cy="329" r="1.5"/>
+<!-- Robot prototype -->
+<path d="M716 292L776 282 824 306 761 321Z" fill="#F8F6F0"/><path d="M716 292V318L760 343 824 327V306M761 321V343"/><path d="M727 289V251L777 241 777 283M737 291V257L767 251V284M731 270L773 262"/><path d="M740 252L737 225 775 218 779 242M746 225V211L765 207V220"/><path d="M736 276L717 279 705 267 727 261M774 264L792 270 806 258 780 254"/><ellipse cx="730" cy="325" rx="9" ry="14" fill="#E8E1D5" transform="rotate(-22 730 325)"/><ellipse cx="806" cy="329" rx="10" ry="13" fill="#E8E1D5" transform="rotate(22 806 329)"/><ellipse cx="777" cy="337" rx="9" ry="13" fill="#E8E1D5" transform="rotate(22 777 337)"/><path d="M727 316L734 333M802 320L808 335M773 328L779 344"/><path d="M745 300L769 295 790 305 765 311Z" fill="url(#hatch)"/><path d="M753 293Q738 280 752 271T763 247" stroke="#B16C42"/>
+<!-- Tools -->
+<path d="M834 336L863 328 866 331 838 339M842 334L838 326 845 324 848 332M856 330L853 323 860 321 863 328"/><path d="M881 344L914 335M879 341L890 337 893 343 882 347Z" stroke="#B16C42"/><path d="M840 302L841 278 863 278 865 312 849 316Z" fill="#F8F6F0"/><path d="M846 278L841 250M851 278L857 246M857 278L865 255"/><path d="M851 252L854 245 859 246 859 252"/>
+<!-- Ground line -->
+<path d="M163 475Q552 467 916 471" stroke-opacity=".25"/><path d="M124 396H147M135 385V407M950 297H971M961 286V308" stroke-opacity=".35"/>
+</g>
+<g fill="#4D6D91" font-family="monospace" font-size="13"><text x="92" y="211" transform="rotate(-7 92 211)">powered by sunlight</text><text x="684" y="68" transform="rotate(4 684 68)">ideas → things</text><text x="829" y="221" transform="rotate(5 829 221)">always a work in progress</text></g>
+<g stroke="#4D6D91" stroke-width="1.2" fill="none" stroke-linecap="round"><path d="M154 220Q140 238 159 267M151 261L159 268 160 258M862 233Q842 241 818 246M824 241L817 246 825 250"/></g>
+</svg>
