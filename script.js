@@ -40,32 +40,20 @@
       document.getElementById('circuit-status').textContent = on ? 'Connection made. Let’s see what we can build.' : 'Every good connection starts somewhere.';
     });
   }
-  const workbench = document.querySelector('.workbench');
-  if (workbench && assets.heroVideo) {
-    const still = workbench.querySelector('img');
-    const control = workbench.querySelector('button');
-    const video = document.createElement('video');
-    video.muted = true; video.loop = true; video.playsInline = true;
-    video.poster = assets.heroVideo.poster; video.preload = 'none';
-    video.setAttribute('aria-label', still.alt); video.hidden = true;
-    workbench.insertBefore(video, control);
-    let userPaused = false;
-    function showStill() { video.pause(); video.hidden = true; still.hidden = false; control.hidden = true; }
-    async function play() {
-      if (reduceMotion.matches) { showStill(); return; }
-      if (!video.getAttribute('src')) video.src = assets.heroVideo.src;
-      try {
-        await video.play(); video.hidden = false; still.hidden = true; control.hidden = false;
-        control.textContent = 'Pause illustration';
-      } catch { showStill(); }
-    }
-    control.addEventListener('click', () => {
-      if (video.paused) { userPaused = false; play(); }
-      else { userPaused = true; video.pause(); control.textContent = 'Play illustration'; }
+  const workbench = document.querySelector('[data-workshop]');
+  if (workbench) {
+    const toggle = workbench.querySelector('.solar-toggle');
+    toggle.addEventListener('click', () => {
+      const on = toggle.getAttribute('aria-pressed') !== 'true';
+      toggle.setAttribute('aria-pressed', String(on));
+      workbench.classList.toggle('is-powered', on);
     });
-    video.addEventListener('error', showStill);
-    reduceMotion.addEventListener('change', () => { if (reduceMotion.matches) showStill(); else if (!userPaused) play(); });
-    play();
+    new IntersectionObserver(([entry]) => {
+      workbench.classList.toggle('is-offscreen', !entry.isIntersecting);
+    }).observe(workbench);
+    document.addEventListener('visibilitychange', () => {
+      workbench.classList.toggle('is-background', document.hidden);
+    });
   }
   document.querySelectorAll('[data-gallery]').forEach(button => button.addEventListener('click', () => {
     const gallery = document.getElementById(button.dataset.gallery);

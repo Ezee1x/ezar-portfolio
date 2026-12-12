@@ -1,3 +1,9 @@
+## Interactive workshop update
+
+The hero now embeds `illustrations/workshop-hero.svg` directly through `scripts/build.mjs`. Edit that SVG to preserve the panel interaction and local sketch variants. The former hero WebP/video overrides no longer control this interactive hero. Other illustration replacements still work as documented below.
+
+The paper edge, shade and robot wire have three hand-authored path variants each. CSS cycles them at approximately 4.5–5.6 frames/second. Structural paths remain fixed. The solar button toggles one class; CSS runs the cells, clipped amber cone and twelve cube edges over 1.385 seconds, then holds. No interaction timers are used. Offscreen/background and user pause stop idle animation; reduced motion uses stable frame zero and immediate on/off rendering.
+
 # Ezar’s Workshop — illustration guide
 
 The site works today with original SVG placeholders. No final artwork is required to use the portfolio.
