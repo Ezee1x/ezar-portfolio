@@ -11,3 +11,33 @@
 
 /* Center an unpaired final project in the three-column exhibition. */
 @media(min-width:901px){.project-grid:has(> .project-card:nth-child(7):last-child):not(:has(> .project-card[hidden])) > .project-card:last-child{grid-column:2}}
+/* Object-local frame swaps; the scene and its structural geometry stay anchored. */
+.workshop-art{display:block;width:100%;height:auto;aspect-ratio:1100/510}
+.sketch-frame{opacity:0;animation:sketch-frame .6s steps(1,end) infinite}
+.frame-1{animation-delay:-.4s}.frame-2{animation-delay:-.2s}
+.detail-1 .sketch-frame{animation-duration:.66s}.detail-1 .frame-1{animation-delay:-.44s}.detail-1 .frame-2{animation-delay:-.22s}
+.detail-2 .sketch-frame{animation-duration:.54s}.detail-2 .frame-1{animation-delay:-.36s}.detail-2 .frame-2{animation-delay:-.18s}
+@keyframes sketch-frame{0%,100%{opacity:1}33.333%,99.999%{opacity:0}}
+.workbench:is(.is-paused,.is-offscreen,.is-background) .sketch-frame{animation-play-state:paused}
+.solar-toggle{position:absolute;left:17.5%;top:57%;transform:translate(-50%,-50%);width:6.5%;height:16%;min-width:44px;min-height:44px;border:1px solid transparent;background:transparent;border-radius:5px;cursor:pointer}
+.solar-toggle:hover{background:#e6bf6126;border-color:#4d6d9155}.solar-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:3px;background:#e6bf6126}
+.sketch-pause{position:absolute;right:0;bottom:0;border:0;background:var(--paper);font:11px var(--mono);padding:12px;color:var(--secondary)}
+.lamp-cone,.solar-cell{opacity:0}.cube-edge{stroke-dasharray:1;stroke-dashoffset:1}
+.is-powered .solar-cell{animation:cell-light .35s both;animation-delay:calc(var(--cell)*.065s)}
+.is-powered .lamp-cone{animation:lamp-light .35s .4s both}
+.is-powered .cube-edge{animation:cube-draw .08s linear both;animation-delay:calc(.48s + var(--edge)*.075s)}
+@keyframes cell-light{0%{opacity:0}60%{opacity:.8}100%{opacity:.28}}
+@keyframes lamp-light{from{opacity:0}to{opacity:1}}
+@keyframes cube-draw{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.sketch-frame{opacity:0}.sketch-frame.frame-0{opacity:1}.sketch-pause{display:none}.is-powered .solar-cell{opacity:.28}.is-powered .lamp-cone{opacity:1}.is-powered .cube-edge{stroke-dashoffset:0}}
+
+/* Compact introduction and three quiet scroll cues. */
+.hero-intro h1{font:400 clamp(23px,3vw,38px)/1.5 var(--mono);letter-spacing:-.05em}
+.hero-intro h1 span{color:var(--blue)}
+.workshop-arrows{flex-direction:row;justify-content:center;gap:15px;min-height:48px;min-width:110px;margin-top:20px}
+.workshop-arrows img{animation:workshop-arrow 2.4s ease-in-out infinite}
+.workshop-arrows img:nth-child(2){animation-delay:.15s}
+.workshop-arrows img:nth-child(3){animation-delay:.3s}
+@keyframes workshop-arrow{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+@media(max-width:600px){.hero-intro h1{font-size:24px;max-width:22ch}.hero-intro h1 span{display:block}}
+@media(prefers-reduced-motion:reduce){.workshop-arrows img{animation:none}}
